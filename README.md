@@ -145,7 +145,7 @@ The public surface introduces the gym and campus community. The authenticated da
 
 ## Architecture
 
-![Uploading CUET FitHub system architecture (1).png…]()
+<img width="1752" height="897" alt="CUET FitHub system architecture (1)" src="https://github.com/user-attachments/assets/535d9728-38ce-4667-a992-3be87462d9a5" />
 
 
 The live application path is:
